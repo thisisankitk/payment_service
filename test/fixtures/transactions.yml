@@ -1,0 +1,25 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  order_id: order-completed-1
+  amount: 9.99
+  idempotency_key: idem-completed-1
+  status: 1
+  payment_url: https://payment-gateway.com/pay/completed001
+  gateway_ref: gateway-completed-1
+
+two:
+  order_id: order-failed-1
+  amount: 19.99
+  idempotency_key: idem-failed-1
+  status: 2
+  payment_url: https://payment-gateway.com/pay/failed001
+  gateway_ref: gateway-failed-1
+
+pending_one:
+  order_id: order-pending-1
+  amount: 29.99
+  idempotency_key: idem-pending-1
+  status: 0
+  payment_url:
+  gateway_ref: gateway-pending-1
